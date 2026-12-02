@@ -1,0 +1,35 @@
+{
+  "name": "sudoku-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vite-node scripts/engine.test.ts",
+    "catalog": "vite-node scripts/generate-catalog.ts",
+    "test:browser": "node scripts/smoke.mjs",
+    "practice:catalog": "vite-node scripts/generate-practice.ts",
+    "test:coaching": "node scripts/coaching-smoke.mjs",
+    "test:catalog": "node scripts/catalog-smoke.mjs",
+    "test:account": "node scripts/account-smoke.mjs",
+    "variants:catalog": "vite-node scripts/generate-variants.ts",
+    "test:construction": "node scripts/construction-smoke.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.95.3",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "playwright": "^1.51.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vite-node": "^3.2.0"
+  }
+}
